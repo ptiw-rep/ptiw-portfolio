@@ -4,8 +4,23 @@
 <head>
   <link rel="icon" type="image/svg+xml" href="favicon.png" />
   <title>Paras Tiwari</title>
-  <script type="module" crossorigin src="/ptiw-portfolio/assets/index-D-Zi07HL.js"></script>
-  <link rel="stylesheet" crossorigin href="/ptiw-portfolio/assets/index-DCis29Dz.css">
+  <script>
+    (function () {
+      try {
+        const storedTheme = localStorage.getItem('theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (storedTheme === 'dark' || (!storedTheme && prefersDark)) {
+          document.documentElement.classList.add('dark');
+        } else {
+          document.documentElement.classList.remove('dark');
+        }
+      } catch (error) {
+        // Ignore localStorage errors.
+      }
+    })();
+  </script>
+  <script type="module" crossorigin src="/ptiw-portfolio/assets/index-y9zqMogi.js"></script>
+  <link rel="stylesheet" crossorigin href="/ptiw-portfolio/assets/index-DOVhiJWx.css">
 </head>
 
 <body>
